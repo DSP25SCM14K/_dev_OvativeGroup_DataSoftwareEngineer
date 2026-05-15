@@ -1,4 +1,4 @@
-# Dev Kumar - Ovative Group Data Software Engineer Portfolio
+# Dev Kumar - Data Engineering Portfolio
 
 Dark-theme portfolio website tailored for a Data Software Engineer profile focused on marketing analytics, Python/SQL ETL/ELT, data platforms, RAG workflows, and production data APIs.
 
@@ -23,4 +23,4 @@ https://github.com/DSP25SCM14K/_dev_OvativeGroup_DataSoftwareEngineer
 
 ## Research Notes
 
-The site copy is informed by Ovative's EMRge positioning around marketing intelligence, incrementality, media measurement, and performance optimization, plus current data engineering practices around ETL/ELT, orchestration, cloud data warehouses, vector search, RAG, and governed analytics delivery.
+The site copy is informed by EMRge positioning around marketing intelligence, incrementality, media measurement, and performance optimization, plus current data engineering practices around ETL/ELT, orchestration, cloud data warehouses, vector search, RAG, and governed analytics delivery.
